@@ -1,5 +1,5 @@
 /*
-Problem: 4130. Candy Distribution
+Problem: 4130. Time Needed to Receive Candy
 Pattern: Greedy / Simulation
 Difficulty: Medium
 
@@ -21,7 +21,7 @@ Key Idea:
 
 class Solution {
 public:
-    int candyDistribution(int numAdults, int numChildren) {
+    int timeNeededToReceiveCandy(int numAdults, int numChildren) {
         int a,c,ac,cc,t=0;
         a=numAdults;
         c=numChildren+1;
